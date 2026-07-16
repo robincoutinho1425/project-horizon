@@ -37,7 +37,6 @@
   font-weight: var(--font-weight-medium);
 }
 
-/* Fluid breakpoint: below 768px, sidebar collapses to icon-only rail */
 @media (max-width: 768px) {
   .sidebar {
     width: 72px;
@@ -47,7 +46,6 @@
   }
 }
 
-/* Below 480px: sidebar hides completely — mobile drawer takes over (FE-02.2) */
 @media (max-width: 480px) {
   .sidebar {
     display: none;
