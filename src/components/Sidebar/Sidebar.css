@@ -1,0 +1,55 @@
+.sidebar {
+  width: 260px;
+  height: 100vh;
+  border-right: 1px solid #e5e7eb;
+  background: #ffffff;
+  flex-shrink: 0;
+}
+
+.sidebar__list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px;
+}
+
+.sidebar__link {
+  width: 100%;
+  text-align: left;
+  padding: 10px 14px;
+  border: none;
+  background: transparent;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: var(--font-size-base);
+  color: #374151;
+  transition: background-color 0.15s ease;
+}
+
+.sidebar__link:hover {
+  background-color: #f3f4f6;
+}
+
+.sidebar__link--active {
+  background-color: #eef2ff;
+  color: #4338ca;
+  font-weight: var(--font-weight-medium);
+}
+
+/* Fluid breakpoint: below 768px, sidebar collapses to icon-only rail */
+@media (max-width: 768px) {
+  .sidebar {
+    width: 72px;
+  }
+  .sidebar__link {
+    text-align: center;
+  }
+}
+
+/* Below 480px: sidebar hides completely — mobile drawer takes over (FE-02.2) */
+@media (max-width: 480px) {
+  .sidebar {
+    display: none;
+  }
+}
